@@ -1,1 +1,3 @@
-Welcome to the bun wiki!
+Bienvenue sur le wiki de BetterUN !
+
+> En construction...
